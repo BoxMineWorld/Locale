@@ -2456,6 +2456,18 @@
         "save": "Save",
         "saved": "Saved"
       }
+    },
+    "audit": {
+      "pageTitle": "Audit log",
+      "empty": "No privileged actions recorded yet.",
+      "loading": "Loading…",
+      "admin": "Admin",
+      "action": "Action",
+      "target": "Target",
+      "when": "When",
+      "detail": "Detail",
+      "prev": "Previous",
+      "next": "Next"
     }
   },
   "titles": {
