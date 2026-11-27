@@ -883,6 +883,12 @@
         "activity": "Atividade",
         "users": "Usuários",
         "settings": "Configurações"
+      },
+      "filters": {
+        "search": "Buscar servidores",
+        "allStatuses": "Todos os status",
+        "running": "Em execução",
+        "offline": "Desligado"
       }
     },
     "account": {
@@ -978,6 +984,16 @@
         "saving": "Salvando...",
         "saved": "Perfil atualizado",
         "failed": "Não foi possível salvar"
+      },
+      "sessions": {
+        "title": "Sessões ativas",
+        "subtitle": "Dispositivos conectados à sua conta",
+        "current": "Este dispositivo",
+        "revoke": "Revogar",
+        "revokeOthers": "Sair dos outros dispositivos",
+        "revoked": "Sessão revogada",
+        "revokeFailed": "Falha ao revogar sessão",
+        "empty": "Não há outras sessões"
       }
     },
     "bots": {
@@ -1344,6 +1360,25 @@
           "failed": "Falha na entrega",
           "expired": "Expirado"
         }
+      }
+    },
+    "status": {
+      "title": "Status do sistema",
+      "operational": "Todos os sistemas operacionais",
+      "degraded": "Interrupção de serviço",
+      "lastChecked": "Última verificação {time}",
+      "checking": "Verificando serviços…",
+      "unavailable": "Status indisponível",
+      "refresh": "Atualizar",
+      "services": {
+        "api": "API",
+        "database": "Banco de dados",
+        "migrations": "Migrações",
+        "cron": "Tarefas em segundo plano"
+      },
+      "states": {
+        "ok": "Operacional",
+        "down": "Indisponível"
       }
     }
   },
@@ -2441,7 +2476,8 @@
     "mineshopServer": "Comprar coins",
     "adminMineshop": "MineShop",
     "games": "Servidores de jogo",
-    "adminGames": "Servidores de jogo"
+    "adminGames": "Servidores de jogo",
+    "status": "Status do sistema"
   },
   "global": {
     "contact": "Fale conosco",
@@ -2729,7 +2765,8 @@
         "home": "Início",
         "pricing": "Preços",
         "team": "Nossa Equipe",
-        "faq": "Perguntas Frequentes"
+        "faq": "Perguntas Frequentes",
+        "status": "Status"
       },
       "social": {
         "heading": "Siga-nos"
