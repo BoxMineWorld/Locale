@@ -589,7 +589,12 @@
           "connected": "Connected to server.",
           "lost": "[Console] Connection lost",
           "inputPlaceholder": "Enter command...",
-          "send": "Send"
+          "send": "Send",
+          "search": "Filter output…",
+          "copy": "Copy",
+          "clear": "Clear",
+          "autoscroll": "Auto-scroll",
+          "noMatches": "No matching lines"
         },
         "status": {
           "offline": "Offline",
