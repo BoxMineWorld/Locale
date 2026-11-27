@@ -100,6 +100,16 @@
         "saving": "Saving...",
         "saved": "Profile updated",
         "failed": "Failed to save"
+      },
+      "sessions": {
+        "title": "Active sessions",
+        "subtitle": "Devices currently signed in to your account",
+        "current": "This device",
+        "revoke": "Revoke",
+        "revokeOthers": "Sign out other devices",
+        "revoked": "Session revoked",
+        "revokeFailed": "Failed to revoke session",
+        "empty": "No other sessions"
       }
     },
     "auth": {
@@ -980,6 +990,12 @@
         "activity": "Activity",
         "users": "Users",
         "settings": "Settings"
+      },
+      "filters": {
+        "search": "Search servers",
+        "allStatuses": "All statuses",
+        "running": "Running",
+        "offline": "Offline"
       }
     },
     "bots": {
@@ -1346,6 +1362,25 @@
           "failed": "Delivery failed",
           "expired": "Expired"
         }
+      }
+    },
+    "status": {
+      "title": "System status",
+      "operational": "All systems operational",
+      "degraded": "Service disruption",
+      "lastChecked": "Last checked {time}",
+      "checking": "Checking services…",
+      "unavailable": "Status unavailable",
+      "refresh": "Refresh",
+      "services": {
+        "api": "API",
+        "database": "Database",
+        "migrations": "Migrations",
+        "cron": "Background jobs"
+      },
+      "states": {
+        "ok": "Operational",
+        "down": "Unavailable"
       }
     }
   },
@@ -2443,7 +2478,8 @@
     "mineshopServer": "Buy coins",
     "adminMineshop": "MineShop",
     "games": "Game servers",
-    "adminGames": "Game servers"
+    "adminGames": "Game servers",
+    "status": "System Status"
   },
   "global": {
     "contact": "Contact us",
@@ -2731,7 +2767,8 @@
         "home": "Home",
         "pricing": "Pricing",
         "team": "Our Team",
-        "faq": "FAQ"
+        "faq": "FAQ",
+        "status": "Status"
       },
       "social": {
         "heading": "Follow Us"
