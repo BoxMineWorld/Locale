@@ -2454,6 +2454,18 @@
         "save": "Salvar",
         "saved": "Salvo"
       }
+    },
+    "audit": {
+      "pageTitle": "Registro de auditoria",
+      "empty": "Nenhuma ação privilegiada registrada ainda.",
+      "loading": "Carregando…",
+      "admin": "Administrador",
+      "action": "Ação",
+      "target": "Alvo",
+      "when": "Quando",
+      "detail": "Detalhe",
+      "prev": "Anterior",
+      "next": "Próximo"
     }
   },
   "titles": {
