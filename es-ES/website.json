@@ -482,7 +482,12 @@
           "connected": "Conectado al servidor.",
           "lost": "[Consola] Conexión perdida",
           "inputPlaceholder": "Introduce un comando...",
-          "send": "Enviar"
+          "send": "Enviar",
+          "search": "Filtrar salida…",
+          "copy": "Copiar",
+          "clear": "Limpiar",
+          "autoscroll": "Desplazamiento automático",
+          "noMatches": "Sin líneas coincidentes"
         },
         "status": {
           "offline": "Sin conexión",
