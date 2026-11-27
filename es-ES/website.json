@@ -2501,7 +2501,8 @@
     "help": "¿Necesitas ayuda urgente?",
     "view_all": "Ver todo",
     "logout": "Cerrar sesión",
-    "loading": "Cargando..."
+    "loading": "Cargando...",
+    "skipToContent": "Saltar al contenido"
   },
   "landing": {
     "navbar": {
