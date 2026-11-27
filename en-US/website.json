@@ -2503,7 +2503,8 @@
     "help": "Need urgent help?",
     "view_all": "View All",
     "logout": "Logout",
-    "loading": "Loading..."
+    "loading": "Loading...",
+    "skipToContent": "Skip to content"
   },
   "landing": {
     "navbar": {
