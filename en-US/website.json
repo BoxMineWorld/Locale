@@ -1371,22 +1371,23 @@
     },
     "status": {
       "title": "System status",
-      "operational": "All systems operational",
-      "degraded": "Service disruption",
+      "nodeStatus": "Node status",
+      "operational": "All nodes operational",
+      "degraded": "Node issues detected",
       "lastChecked": "Last checked {time}",
-      "checking": "Checking services…",
+      "checking": "Checking nodes…",
       "unavailable": "Status unavailable",
       "refresh": "Refresh",
-      "services": {
-        "api": "API",
-        "database": "Database",
-        "migrations": "Migrations",
-        "cron": "Background jobs"
-      },
-      "states": {
-        "ok": "Operational",
-        "down": "Unavailable"
-      }
+      "node": "Node",
+      "ram": "RAM",
+      "disk": "Disk",
+      "servers": "Servers",
+      "suspended": "Suspended",
+      "available": "Available",
+      "limit": "Limit",
+      "uptime7d": "Uptime (7 days)",
+      "noNodes": "No nodes configured",
+      "checks": "checks"
     }
   },
   "admin": {

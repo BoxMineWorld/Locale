@@ -1369,22 +1369,23 @@
     },
     "status": {
       "title": "Estado del sistema",
-      "operational": "Todos los sistemas operativos",
-      "degraded": "Interrupción del servicio",
+      "nodeStatus": "Estado de los nodos",
+      "operational": "Todos los nodos operativos",
+      "degraded": "Problemas detectados en los nodos",
       "lastChecked": "Última comprobación {time}",
-      "checking": "Comprobando servicios…",
+      "checking": "Comprobando nodos…",
       "unavailable": "Estado no disponible",
       "refresh": "Actualizar",
-      "services": {
-        "api": "API",
-        "database": "Base de datos",
-        "migrations": "Migraciones",
-        "cron": "Tareas en segundo plano"
-      },
-      "states": {
-        "ok": "Operativo",
-        "down": "No disponible"
-      }
+      "node": "Nodo",
+      "ram": "RAM",
+      "disk": "Disco",
+      "servers": "Servidores",
+      "suspended": "Suspendidos",
+      "available": "Disponibles",
+      "limit": "Límite",
+      "uptime7d": "Disponibilidad (7 días)",
+      "noNodes": "No hay nodos configurados",
+      "checks": "comprobaciones"
     }
   },
   "admin": {
