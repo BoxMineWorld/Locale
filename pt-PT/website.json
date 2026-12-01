@@ -899,6 +899,10 @@
         "allStatuses": "Todos os estados",
         "running": "Em execução",
         "offline": "Desligado"
+      },
+      "diskWarning": {
+        "nearLimit": "O teu servidor está a usar {used} de {limit}. Liberta espaço em breve.",
+        "overLimit": "Limite de disco atingido: {used} de {limit}. Apaga ficheiros para iniciar o servidor e carregar ficheiros novos."
       }
     },
     "account": {
