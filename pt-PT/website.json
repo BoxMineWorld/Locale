@@ -785,6 +785,8 @@
       },
       "schedules": {
         "newTitle": "Novo agendamento",
+        "editTitle": "Editar agendamento",
+        "save": "Guardar",
         "newSubtitle": "Automatiza ações de energia, comandos e cópias de segurança com cron.",
         "namePlaceholder": "Nome",
         "cron": {
@@ -802,7 +804,8 @@
           "runNow": "Executar agora",
           "addTask": "Adicionar tarefa",
           "delete": "Eliminar",
-          "removeTask": "Remover tarefa"
+          "removeTask": "Remover tarefa",
+          "edit": "Editar"
         },
         "deleteModal": {
           "title": "Eliminar agendamento",
@@ -829,7 +832,9 @@
           "running": "Agendamento em execução",
           "runFailed": "Não foi possível executar",
           "taskAdded": "Tarefa adicionada",
-          "taskAddFailed": "Não foi possível adicionar a tarefa"
+          "taskAddFailed": "Não foi possível adicionar a tarefa",
+          "updated": "Agendamento atualizado",
+          "updateFailed": "Não foi possível atualizar o agendamento"
         }
       },
       "users": {
