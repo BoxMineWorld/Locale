@@ -1006,6 +1006,10 @@
         "allStatuses": "All statuses",
         "running": "Running",
         "offline": "Offline"
+      },
+      "diskWarning": {
+        "nearLimit": "Your server is using {used} of {limit}. Free up space soon.",
+        "overLimit": "Disk limit reached: {used} of {limit}. Delete files to start the server and upload new files."
       }
     },
     "bots": {
