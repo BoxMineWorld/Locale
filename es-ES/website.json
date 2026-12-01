@@ -785,6 +785,8 @@
       },
       "schedules": {
         "newTitle": "Nueva programación",
+        "editTitle": "Editar programación",
+        "save": "Guardar",
         "newSubtitle": "Automatiza acciones de energía, comandos y copias de seguridad con cron.",
         "namePlaceholder": "Nombre",
         "cron": {
@@ -802,7 +804,8 @@
           "runNow": "Ejecutar ahora",
           "addTask": "Añadir tarea",
           "delete": "Eliminar",
-          "removeTask": "Eliminar tarea"
+          "removeTask": "Eliminar tarea",
+          "edit": "Editar"
         },
         "deleteModal": {
           "title": "Eliminar programación",
@@ -829,7 +832,9 @@
           "running": "Programación en ejecución",
           "runFailed": "No se pudo ejecutar",
           "taskAdded": "Tarea añadida",
-          "taskAddFailed": "No se pudo añadir la tarea"
+          "taskAddFailed": "No se pudo añadir la tarea",
+          "updated": "Programación actualizada",
+          "updateFailed": "No se pudo actualizar la programación"
         }
       },
       "users": {

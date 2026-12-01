@@ -892,6 +892,8 @@
       },
       "schedules": {
         "newTitle": "New schedule",
+        "editTitle": "Edit schedule",
+        "save": "Save",
         "newSubtitle": "Automate power actions, commands and backups with cron.",
         "namePlaceholder": "Name",
         "cron": {
@@ -909,7 +911,8 @@
           "runNow": "Run now",
           "addTask": "Add task",
           "delete": "Delete",
-          "removeTask": "Remove task"
+          "removeTask": "Remove task",
+          "edit": "Edit"
         },
         "deleteModal": {
           "title": "Delete schedule",
@@ -936,7 +939,9 @@
           "running": "Schedule running",
           "runFailed": "Failed to run",
           "taskAdded": "Task added",
-          "taskAddFailed": "Failed to add task"
+          "taskAddFailed": "Failed to add task",
+          "updated": "Schedule updated",
+          "updateFailed": "Failed to update schedule"
         }
       },
       "users": {
