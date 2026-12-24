@@ -1371,7 +1371,7 @@
         "noPlans": "No hay planes disponibles por ahora",
         "unavailable": "Sin stock",
         "featured": "El más elegido",
-        "licence": "licencia",
+        "licence": "una sola vez",
         "requiresBigger": "Necesita un plan mayor",
         "vcpu": "vCPU",
         "ram": "RAM",
@@ -1436,7 +1436,7 @@
         "cancelled": "Cancelada, funciona hasta",
         "specs": "Recursos",
         "provisioning": "Tu MVPS se está creando. Tarda alrededor de un minuto.",
-        "licensePending": "Esperando su licencia. Funciona, pero Windows todavía no está activado."
+        "licensePending": "Estamos preparando tu MVPS. Te avisamos en cuanto esté lista."
       },
       "stats": {
         "services": "Servicios",
@@ -2393,7 +2393,7 @@
         "slug": "Id de la plantilla",
         "family": "Familia",
         "price": "Licencia /mes (USD)",
-        "requiresLicense": "Consume una clave de licencia",
+        "requiresLicense": "Se vende bajo pedido: la MVPS se crea al cargar su clave",
         "minVcpu": "vCPU mínimas",
         "minRam": "RAM mínima (MiB)",
         "minDisk": "Disco mínimo (GiB)",
@@ -2470,12 +2470,12 @@
         "free": "Libres",
         "none": "No hay licencias cargadas",
         "hint": "Claves OEM que se entregan al dar de alta y vuelven al pool cuando el cliente da de baja.",
-        "pending": "Esperando licencia",
-        "pendingHint": "Se pidieron antes de que tuviéramos clave. Cardá una y se activan.",
-        "assign": "Asignar clave",
+        "pending": "Encargos por entregar",
+        "pendingHint": "El cliente ya pagó y está esperando. Carga la clave y se crea su MVPS.",
+        "assign": "Entregar",
         "assignKey": "Clave de producto",
-        "assigned": "Clave asignada y activada",
-        "noPending": "Nada esperando licencia"
+        "assigned": "Entregada: la MVPS se está creando",
+        "noPending": "Ningún encargo por entregar"
       },
       "saved": "Guardado",
       "deleted": "Eliminado",

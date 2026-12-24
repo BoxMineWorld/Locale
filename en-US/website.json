@@ -1371,7 +1371,7 @@
         "noPlans": "No plans available right now",
         "unavailable": "Sold out",
         "featured": "Most popular",
-        "licence": "licence",
+        "licence": "one time",
         "requiresBigger": "Needs a larger plan",
         "vcpu": "vCPU",
         "ram": "RAM",
@@ -1436,7 +1436,7 @@
         "cancelled": "Cancelled, runs until",
         "specs": "Specs",
         "provisioning": "Your MVPS is being created. This takes about a minute.",
-        "licensePending": "Waiting for its licence. It works, but Windows is not activated yet."
+        "licensePending": "We are preparing your MVPS. We will let you know as soon as it is ready."
       },
       "stats": {
         "services": "Services",
@@ -2393,7 +2393,7 @@
         "slug": "Template id",
         "family": "Family",
         "price": "Licence /month (USD)",
-        "requiresLicense": "Consumes a licence key",
+        "requiresLicense": "Sold on request: the MVPS is created when its key is loaded",
         "minVcpu": "Min vCPU",
         "minRam": "Min RAM (MiB)",
         "minDisk": "Min disk (GiB)",
@@ -2470,12 +2470,12 @@
         "free": "Free",
         "none": "No licences loaded",
         "hint": "OEM keys handed out on order and returned to the pool on cancellation.",
-        "pending": "Waiting for a licence",
-        "pendingHint": "Ordered before we had a key. Load one and it gets activated.",
-        "assign": "Assign key",
+        "pending": "Requests to deliver",
+        "pendingHint": "The customer has paid and is waiting. Load the key and the MVPS gets created.",
+        "assign": "Deliver",
         "assignKey": "Product key",
-        "assigned": "Key assigned and activated",
-        "noPending": "Nothing waiting for a licence"
+        "assigned": "Delivered: the MVPS is being created",
+        "noPending": "No requests to deliver"
       },
       "saved": "Saved",
       "deleted": "Deleted",
