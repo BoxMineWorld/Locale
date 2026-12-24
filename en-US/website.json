@@ -687,6 +687,8 @@
           "botInstallFailed": "Failed to install bot",
           "openFailed": "Failed to open file",
           "deleteSelectedFailed": "Failed to delete selected items",
+          "copied": "Copied to clipboard",
+          "copyFailed": "Could not copy",
           "operationFailed": "Operation failed"
         },
         "botModal": {
@@ -1890,6 +1892,7 @@
         "cycleDuration": "Cycle Duration",
         "oneTime": "One-time",
         "hourly": "Hourly",
+        "weekly": "Weekly",
         "daily": "Daily",
         "monthly": "Monthly",
         "yearly": "Yearly",
