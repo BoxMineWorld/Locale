@@ -981,7 +981,9 @@
         "backupDone": "Eu salvei",
         "disableTitle": "Desativar duas etapas",
         "disablePrompt": "Digite um código do seu app (ou um código de backup) para desativar 2FA.",
-        "failed": "Algo deu errado"
+        "failed": "Algo deu errado",
+        "force2faTitle": "Seu cargo exige a autenticação em duas etapas.",
+        "force2faMessage": "Ative a 2FA abaixo para continuar usando o painel: o resto do site fica bloqueado até você fazer isso."
       },
       "badges": {
         "title": "Emblemas"

@@ -981,7 +981,9 @@
         "backupDone": "Los guardé",
         "disableTitle": "Desactivar dos pasos",
         "disablePrompt": "Introduce un código de tu app (o un código de respaldo) para desactivar 2FA.",
-        "failed": "Algo salió mal"
+        "failed": "Algo salió mal",
+        "force2faTitle": "Tu rol requiere la autenticación en dos pasos.",
+        "force2faMessage": "Activa la 2FA aquí abajo para seguir usando el panel: el resto del sitio queda bloqueado hasta que lo hagas."
       },
       "badges": {
         "title": "Insignias"
