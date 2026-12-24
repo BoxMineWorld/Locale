@@ -41,6 +41,7 @@
         "save": "Update password",
         "saving": "Updating…",
         "saved": "Password updated",
+        "savedKeysKept": "Password updated. Your account still has {count} API key(s): delete the ones you do not recognise.",
         "mismatch": "The passwords don't match",
         "tooShort": "Password must be at least 8 characters",
         "failed": "Could not update the password"

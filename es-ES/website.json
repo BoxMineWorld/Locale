@@ -249,7 +249,7 @@
         "messages": {
           "fetchingPortal": "Obteniendo portal de facturación...",
           "redirecting": "Redirigiendo...",
-          "noPurchaseYet": "Realizá una compra para acceder a la facturación",
+          "noPurchaseYet": "Realiza una compra para acceder a la facturación",
           "portalFailed": "No se pudo cargar el portal de facturación",
           "connectFailed": "No se pudo conectar",
           "creatingInvoice": "Creando factura...",
@@ -941,6 +941,7 @@
         "save": "Actualizar contraseña",
         "saving": "Actualizando…",
         "saved": "Contraseña actualizada",
+        "savedKeysKept": "Contraseña actualizada. Tu cuenta conserva {count} clave(s) de API: borra las que no reconozcas.",
         "mismatch": "Las contraseñas no coinciden",
         "tooShort": "La contraseña debe tener al menos 8 caracteres",
         "failed": "No se pudo actualizar la contraseña"
@@ -981,7 +982,9 @@
         "backupDone": "Los guardé",
         "disableTitle": "Desactivar dos pasos",
         "disablePrompt": "Introduce un código de tu app (o un código de respaldo) para desactivar 2FA.",
-        "failed": "Algo salió mal"
+        "failed": "Algo salió mal",
+        "force2faTitle": "Tu rol requiere la autenticación en dos pasos.",
+        "force2faMessage": "Activa la 2FA aquí abajo para seguir usando el panel: el resto del sitio queda bloqueado hasta que lo hagas."
       },
       "badges": {
         "title": "Insignias"
@@ -1029,7 +1032,7 @@
         "hint": "El repositorio ya debe tener al menos una release pública en GitHub. Solo la última release es instalable, y únicamente después de que un admin la revise."
       },
       "messages": {
-        "fillEveryField": "Completá todos los campos",
+        "fillEveryField": "Completa todos los campos",
         "submitted": "Bot enviado a revisión",
         "submitFailed": "No se pudo enviar el bot"
       }
@@ -1086,7 +1089,7 @@
     },
     "notFound": {
       "title": "¡Ups! Página no encontrada",
-      "description": "Parece que la página que buscás no existe o pudo haber sido eliminada.",
+      "description": "Parece que la página que buscas no existe o pudo haber sido eliminada.",
       "backHome": "Volver al inicio"
     },
     "staff": {
@@ -1184,7 +1187,7 @@
     "mvps": {
       "title": "Tus MVPS",
       "subtitle": "Servidores virtuales con su propio rango de puertos",
-      "empty": "Todavía no tenés ninguna MVPS",
+      "empty": "Todavía no tienes ninguna MVPS",
       "emptyHint": "Una MVPS es una máquina virtual con acceso root, IP propia y un rango de puertos publicados. Se paga en dólares.",
       "buyBtn": "Contratar una MVPS",
       "orders": "Pedidos recientes",
@@ -1211,7 +1214,7 @@
       },
       "buy": {
         "title": "Contratar una MVPS",
-        "plan": "Elegí un plan",
+        "plan": "Elige un plan",
         "os": "Sistema operativo",
         "addons": "Extras",
         "details": "Datos",
@@ -1326,14 +1329,14 @@
       "bedrock": "IP Bedrock",
       "version": "Versión",
       "copied": "Copiado al portapapeles",
-      "packagesTitle": "Elegí tu paquete",
+      "packagesTitle": "Elige tu paquete",
       "popular": "Más elegido",
       "bonus": "de regalo",
       "perCoin": "por coin",
       "buy": "Comprar",
       "processing": "Creando el pago...",
       "method": "Método de pago",
-      "loginRequired": "Iniciá sesión para comprar coins",
+      "loginRequired": "Inicia sesión para comprar coins",
       "nick": {
         "label": "Tu nick de Minecraft",
         "placeholder": "Steve",
@@ -1341,23 +1344,23 @@
         "checking": "Verificando...",
         "found": "Jugador encontrado",
         "online": "Está conectado ahora",
-        "notFound": "Este nick nunca entró al servidor. Igual podés comprar: las coins se entregan cuando entres.",
-        "unchecked": "No se pudo verificar ahora, pero podés seguir."
+        "notFound": "Este nick nunca entró al servidor. Igual puedes comprar: las coins se entregan cuando entres.",
+        "unchecked": "No se pudo verificar ahora, pero puedes seguir."
       },
       "confirm": {
         "title": "Confirmar compra",
         "text": "Vas a comprar {coins} {currency} para {player} en {server}.",
-        "warning": "Revisá bien el nick: las coins se acreditan en esa cuenta y no se pueden mover después.",
+        "warning": "Revisa bien el nick: las coins se acreditan en esa cuenta y no se pueden mover después.",
         "cancel": "Cancelar",
         "pay": "Ir a pagar",
         "manual": "Registrar la orden"
       },
       "manual": {
         "title": "Cómo pagar",
-        "created": "La orden quedó registrada. Seguí las instrucciones para pagarla."
+        "created": "La orden quedó registrada. Sigue las instrucciones para pagarla."
       },
       "errors": {
-        "noNick": "Escribí tu nick de Minecraft",
+        "noNick": "Escribe tu nick de Minecraft",
         "failed": "No se pudo iniciar el pago",
         "connection": "No se pudo conectar con el servidor"
       },
@@ -2288,7 +2291,7 @@
         "user": "Usuario",
         "userSearch": "Buscar por nombre o email",
         "userNoResults": "Ningún usuario coincide",
-        "userPick": "Elegí un usuario",
+        "userPick": "Elige un usuario",
         "name": "Nombre del servidor",
         "os": "Sistema",
         "nodeAuto": "El que tenga lugar",
