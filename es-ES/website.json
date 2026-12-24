@@ -1147,6 +1147,8 @@
         "back": "Volver",
         "viewImage": "Ver foto",
         "open": "Abrir archivo",
+        "pick": "Elige un chat para leerlo aquí.",
+        "openFull": "Abrir en grande",
         "notFriends": "Ya no son amigos: no se pueden ver ni enviar mensajes.",
         "failed": "No se pudo enviar.",
         "micDenied": "Permite el micrófono para grabar mensajes de voz.",
