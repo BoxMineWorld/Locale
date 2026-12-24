@@ -1371,7 +1371,7 @@
         "noPlans": "Nenhum plano disponível no momento",
         "unavailable": "Esgotado",
         "featured": "O mais escolhido",
-        "licence": "licença",
+        "licence": "uma única vez",
         "requiresBigger": "Precisa de um plano maior",
         "vcpu": "vCPU",
         "ram": "RAM",
@@ -1436,7 +1436,7 @@
         "cancelled": "Cancelada, funciona até",
         "specs": "Recursos",
         "provisioning": "Sua MVPS está sendo criada. Leva cerca de um minuto.",
-        "licensePending": "Aguardando a licença. Funciona, mas o Windows ainda não está ativado."
+        "licensePending": "Estamos preparando a sua MVPS. Avisamos assim que estiver pronta."
       },
       "stats": {
         "services": "Serviços",
@@ -2393,7 +2393,7 @@
         "slug": "Id do modelo",
         "family": "Família",
         "price": "Licença /mês (USD)",
-        "requiresLicense": "Consome uma chave de licença",
+        "requiresLicense": "Vendido sob encomenda: a MVPS é criada ao carregar a chave",
         "minVcpu": "vCPU mínimas",
         "minRam": "RAM mínima (MiB)",
         "minDisk": "Disco mínimo (GiB)",
@@ -2470,12 +2470,12 @@
         "free": "Livres",
         "none": "Nenhuma licença carregada",
         "hint": "Chaves OEM entregues na contratação e devolvidas ao pool quando o cliente cancela.",
-        "pending": "Aguardando licença",
-        "pendingHint": "Pedidas antes de termos chave. Carregue uma e elas são ativadas.",
-        "assign": "Atribuir chave",
+        "pending": "Encomendas a entregar",
+        "pendingHint": "O cliente já pagou e está esperando. Carregue a chave e a MVPS é criada.",
+        "assign": "Entregar",
         "assignKey": "Chave do produto",
-        "assigned": "Chave atribuída e ativada",
-        "noPending": "Nada aguardando licença"
+        "assigned": "Entregue: a MVPS está sendo criada",
+        "noPending": "Nenhuma encomenda a entregar"
       },
       "saved": "Salvo",
       "deleted": "Excluído",
