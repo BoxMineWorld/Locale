@@ -23,7 +23,8 @@
         "twoFactorPrompt": "Introduz o código de 6 dígitos da tua app autenticadora (ou um código de recuperação).",
         "twoFactorCode": "Código de autenticação",
         "twoFactorVerify": "Verificar",
-        "twoFactorInvalid": "Código inválido"
+        "twoFactorInvalid": "Código incorreto. Espere que a sua app mostre um novo e escreva-o.",
+        "twoFactorExpired": "O tempo para escrever o código acabou. Inicie sessão novamente."
       },
       "signUp": {
         "title": "Criar conta",

@@ -131,7 +131,8 @@
         "twoFactorPrompt": "Enter the 6-digit code from your authenticator app (or a backup code).",
         "twoFactorCode": "Authentication code",
         "twoFactorVerify": "Verify",
-        "twoFactorInvalid": "Invalid code"
+        "twoFactorInvalid": "Wrong code. Wait for a new one in your app and type it.",
+        "twoFactorExpired": "The time to type the code ran out. Sign in again."
       },
       "signUp": {
         "title": "Create Account",
