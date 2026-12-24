@@ -981,7 +981,9 @@
         "backupDone": "Guardei-os",
         "disableTitle": "Desativar dois fatores",
         "disablePrompt": "Introduz um código da tua app (ou um código de recuperação) para desativar 2FA.",
-        "failed": "Algo correu mal"
+        "failed": "Algo correu mal",
+        "force2faTitle": "O teu cargo exige a autenticação de dois fatores.",
+        "force2faMessage": "Ativa a 2FA abaixo para continuares a usar o painel: o resto do site fica bloqueado até o fazeres."
       },
       "badges": {
         "title": "Emblemas"
