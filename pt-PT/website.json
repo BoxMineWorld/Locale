@@ -941,6 +941,7 @@
         "save": "Atualizar palavra-passe",
         "saving": "A atualizar…",
         "saved": "Palavra-passe atualizada",
+        "savedKeysKept": "Palavra-passe atualizada. A sua conta mantém {count} chave(s) de API: elimine as que não reconhece.",
         "mismatch": "As palavras-passe não coincidem",
         "tooShort": "A palavra-passe deve ter pelo menos 8 caracteres",
         "failed": "Não foi possível atualizar a palavra-passe"
