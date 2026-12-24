@@ -1153,6 +1153,13 @@
         "failed": "Couldn't send.",
         "micDenied": "Allow the microphone to record voice messages.",
         "tooBig": "The file must be under 8 MB.",
+        "giftDollars": "Dollar balance",
+        "giftDollarsHint": "It is added to their balance, to pay for servers, games and MVPS.",
+        "giftPay": "Pay {amount}",
+        "removeFriend": "Remove friend",
+        "bubble": "Chat bubble on other pages",
+        "bubbleHide": "Hide the bubble",
+        "bubbleHidden": "Bubble hidden. You can turn it back on in Chats.",
         "themes": [
           "BoxMine",
           "Midnight",
