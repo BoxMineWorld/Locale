@@ -1153,6 +1153,13 @@
         "failed": "Não foi possível enviar.",
         "micDenied": "Permita o microfone para gravar mensagens de voz.",
         "tooBig": "O arquivo deve ter menos de 8 MB.",
+        "giftDollars": "Saldo em dólares",
+        "giftDollarsHint": "É somado ao saldo da pessoa, para pagar servidores, jogos e MVPS.",
+        "giftPay": "Pagar {amount}",
+        "removeFriend": "Remover amigo",
+        "bubble": "Balão de chats nas outras páginas",
+        "bubbleHide": "Ocultar o balão",
+        "bubbleHidden": "Balão oculto. Você pode reativá-lo em Chats.",
         "themes": [
           "BoxMine",
           "Meia-noite",
