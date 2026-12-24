@@ -941,6 +941,7 @@
         "save": "Atualizar senha",
         "saving": "Atualizando…",
         "saved": "Senha atualizada",
+        "savedKeysKept": "Senha atualizada. Sua conta ainda tem {count} chave(s) de API: exclua as que você não reconhece.",
         "mismatch": "As senhas não coincidem",
         "tooShort": "A senha deve ter pelo menos 8 caracteres",
         "failed": "Não foi possível atualizar a senha"

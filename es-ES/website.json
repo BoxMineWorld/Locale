@@ -941,6 +941,7 @@
         "save": "Actualizar contraseña",
         "saving": "Actualizando…",
         "saved": "Contraseña actualizada",
+        "savedKeysKept": "Contraseña actualizada. Tu cuenta conserva {count} clave(s) de API: borra las que no reconozcas.",
         "mismatch": "Las contraseñas no coinciden",
         "tooShort": "La contraseña debe tener al menos 8 caracteres",
         "failed": "No se pudo actualizar la contraseña"
